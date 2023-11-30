@@ -8,7 +8,7 @@
 - Bridged adapter
 
 ## What are the three options of promiscuous mode and what does each do?
-- 1) **Deny**: Any traffic that is not intended to the virtual network adapter of the VM is hidden from the VM. This option is set by default; 2) **Allow VMs**: All traffic is hidden from the VM network adapter except the traffic transmitted to and from other VMs; and 3) **Allow All**: There are no restrictions in this mode. A VM network adapter can see all incoming and outgoing traffic.
+-  1) **Deny**: Any traffic that is not intended to the virtual network adapter of the VM is hidden from the VM. This option is set by default; 2) **Allow VMs**: All traffic is hidden from the VM network adapter except the traffic transmitted to and from other VMs; and 3) **Allow All**: There are no restrictions in this mode. A VM network adapter can see all incoming and outgoing traffic.
 
 ## What is Port Forwarding?
 - Port forwarding is a process of intercepting traffic addressed to the appropriate IP address and port in addition to redirecting that traffic to a different IP address and/or port, and one of the most popular use cases for port forwarding is by providing access to particular network services that are hidden behind the NAT from external networks.
